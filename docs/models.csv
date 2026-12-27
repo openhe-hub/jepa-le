@@ -1,0 +1,37 @@
+key,model,family,role,environment
+dfot_k600,DFoT (K600),DFoT,future_forecast,
+dino,DINOv2 L,DINO,encoder_only,
+dinof,DINO-Foresight,DINO-Foresight,future_forecast,
+dinowm_pt,DINO-WM,DINO-WM,action_conditioned,PushT
+epi_pt,EpiWM,LeWM with EpiWM variant,action_conditioned,PushT
+epi_rooms,EpiWM,LeWM with EpiWM variant,action_conditioned,TwoRoom
+flexi_pt,FlexiWorld,FlexiWorld,action_conditioned,PushT
+flexi_rooms,FlexiWorld,FlexiWorld,action_conditioned,TwoRoom
+hjepa_pt,H-JEPA (level 1),H-JEPA level 1,action_conditioned,PushT
+ijepa_h,I-JEPA H,I-JEPA,encoder_only,
+intact_pt,INTACT E1,INTACT,action_conditioned,PushT
+intact_rooms,INTACT E1,INTACT,action_conditioned,TwoRoom
+jepawm_pt,JEPA-WM,JEPA-WM,action_conditioned,PushT
+l2wm_pt,L²WM,L2WM,action_conditioned,PushT
+l2wm_rooms,L²WM,L2WM,action_conditioned,TwoRoom
+latentf,Latent-Foresight,Latent-Foresight,future_forecast,
+levjepa_l,LeVJEPA 1.5 L,LeJEPA image/video,encoder_only,
+lewam_pt,LeWAM,LeWAM,action_conditioned,PushT
+lewam_rooms,LeWAM,LeWAM,action_conditioned,TwoRoom
+lewm_pt,LeWM,LeWM with EpiWM variant,action_conditioned,PushT
+lewm_rooms,LeWM,LeWM with EpiWM variant,action_conditioned,TwoRoom
+mae_k400,VideoMAE B (K400),VideoMAE,masked_suffix,
+mae_ssv2,VideoMAE B (SSv2),VideoMAE,masked_suffix,
+ok_dino,DINO B/16,DINO,encoder_only,
+ok_ibot,iBOT B/16,iBOT,encoder_only,
+ok_lejepa,LeJEPA B/16,LeJEPA image/video,encoder_only,
+robojepa22m,RoboJEPA 22M,RoboJEPA,action_conditioned,RoboCasa
+salt_pt,SALT,SALT,action_conditioned,PushT
+salt_rooms,SALT,SALT,action_conditioned,TwoRoom
+v1l,V-JEPA 1 L,V-JEPA,masked_suffix,
+v21b,V-JEPA 2.1 B,V-JEPA,encoder_only,
+v21g,V-JEPA 2.1 g,V-JEPA,masked_suffix,
+v21l,V-JEPA 2.1 L,V-JEPA,encoder_only,
+v2g,V-JEPA 2 g,V-JEPA,masked_suffix,
+v2l,V-JEPA 2 L,V-JEPA,masked_suffix,
+vj21_2b,V-JEPA 2.1 G,V-JEPA,masked_suffix,
