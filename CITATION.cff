@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please credit the JEPA’s Last Exam benchmark when using the evaluation tools."
+title: "JEPA’s Last Exam"
+type: software
+authors:
+  - family-names: He
+    given-names: Zhewen
+    affiliation: New York University
+  - family-names: Hu
+    given-names: Junyi
+    affiliation: New York University
+  - family-names: Liang
+    given-names: Jiazhao
+    affiliation: New York University
+  - family-names: Huang
+    given-names: Haomian
+    affiliation: New York University
+  - family-names: Fang
+    given-names: Yi
+    affiliation: New York University
+repository-code: "https://github.com/openhe-hub/jepa-le"
+url: "https://openhe-hub.github.io/jepa-le/"
+license: MIT

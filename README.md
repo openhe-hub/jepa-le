@@ -48,7 +48,17 @@ python3 example.py toy
 python3 score.py toy/private.jsonl toy/predictions.jsonl
 ```
 
-The separate `history.py` adapter expects authorized cadence packs. Its slow and fast choices differ from the opposite directions used in Rails. Use `rails.py` with this release.
+## Test temporal cadence
+
+For released cadence archives listed in [the input inventory](https://huggingface.co/datasets/openhe/jepa-le/blob/main/panels.csv), keep the original ZIP name. Run `python3 cadence.py speed.zip` with the corresponding downloaded file. A subset has its own denominators. Use the score replay below to check the entire six-domain comparison.
+
+```python
+from cadence import evaluate
+from history import predict
+print(evaluate("speed.zip", callback=predict))
+```
+
+The callback receives a copy of one eight-frame history and a 16 × 16 patch mask. Return a function that scores one four-frame candidate. The reference compares the last visible RGB step with each continuation’s average step size. Histories and candidates are shuffled independently. A single preference cannot pass both decisions. The standalone `history.py` adapter also supports authorized original pack directories.
 
 ## Scope
 
