@@ -2,7 +2,7 @@
 
 This guide covers the research collection. The download manifest for each release identifies the files available in that version. Several sources appear only in aggregate measurements or in the description of a task. The license for JLE code does not relicense upstream material.
 
-The gallery draws on a separate set of 108 pilot questions across six domains. Images labelled as illustrations explain the task and do not reproduce the original observations. The 1,300 temporal records are counted once per recording or episode, even when both cadence and trajectory tests reuse them.
+The gallery shows 122 questions. 107 come from a separate set of 108 pilot questions across six domains, and 15 come from the evaluation (PushT, TwoRoom, Craftax and BridgeData V2). Images labelled as schematics are JLE drawings. They explain the task and do not reproduce the original observations. Schematics stand in for KITTI and Minecraft recordings, whose terms do not let us pass the frames on, and for three TUM RGB-D questions in which people walk past the camera. A few other TUM RGB-D frames in the gallery show a person at a desk or at the edge of the view, as recorded in the public dataset. The 1,300 temporal records are counted once per recording or episode, even when both cadence and trajectory tests reuse them.
 
 ## Attribution for images and observations
 
@@ -18,6 +18,10 @@ JLE selects temporal windows, changes sampling intervals, resizes or crops image
 
 When sharing CC BY material, retain the source credits, license links and change descriptions. Identify any further changes you make. The licenses carry no warranty and do not waive third-party privacy or publicity rights.
 
+## Typeface
+
+The project page uses a subset of [Atkinson Hyperlegible Next](https://github.com/googlefonts/atkinson-hyperlegible-next) under the SIL Open Font License 1.1. The license text is in `docs/FONT_LICENSE.txt` in the code repository.
+
 ## Generated experiments
 
 - **Rails** uses two disks and short rails simulated by JLE with [Pymunk](https://www.pymunk.org/) and rasterized using [OpenCV](https://opencv.org/). The two layouts, motion histories, collision tests and endpoint choices are generated from simulation.
@@ -26,7 +30,7 @@ When sharing CC BY material, retain the source credits, license links and change
 
 ## Sources with separate access conditions
 
-Obtain these sources from the listed providers under their own terms. A reference, score or illustration does not convey permission to redistribute a source recording.
+Obtain these sources from the listed providers under their own terms. A reference, score or schematic does not convey permission to redistribute a source recording.
 
 | Source | Scope and terms |
 |---|---|

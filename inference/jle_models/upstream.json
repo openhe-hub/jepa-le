@@ -1,0 +1,539 @@
+{
+  "stable-worldmodel": {
+    "repo": "galilai-group/stable-worldmodel",
+    "revision": "21446f1ede6d5284e981bd7b47f432b994e6d812",
+    "prefix": "https://raw.githubusercontent.com/galilai-group/stable-worldmodel/21446f1ede6d5284e981bd7b47f432b994e6d812",
+    "files": {
+      "LICENSE": [
+        1070,
+        "ff0b00150aa5d2ad4e4658a5f7b90d9316f9baa2199429255e61e3a47ee54252"
+      ],
+      "stable_worldmodel/wm/lewm/lewm.py": [
+        4773,
+        "10ad1c2365b569ad3f9cbda17c8154d799c3b0c4fc5d707a44dca600b5ca8315"
+      ],
+      "stable_worldmodel/wm/lewm/module.py": [
+        8088,
+        "d276fb896712bed23f70f25ae9774e5ce7b3ab44fbb6bf4dea61065ba1388ef9"
+      ]
+    }
+  },
+  "jepa": {
+    "repo": "facebookresearch/jepa",
+    "revision": "51c59d518fc63c08464af6de585f78ac0c7ed4d5",
+    "prefix": "https://raw.githubusercontent.com/facebookresearch/jepa/51c59d518fc63c08464af6de585f78ac0c7ed4d5",
+    "files": {
+      "LICENSE": [
+        19337,
+        "1b0556efdc7e72b17b706c041002c6cdc1e0aa257f5e5676ea0f887b2f0854ec"
+      ],
+      "src/masks/utils.py": [
+        681,
+        "2297fb30aabdbc635a7b9e9793806cebec62367f032d4b9bd57fbb4e1681a381"
+      ],
+      "src/models/predictor.py": [
+        8562,
+        "2a2d6febea26d5a670445f97bc9bc4c726617ee3d02a38f9aeff3b4b6db5a816"
+      ],
+      "src/models/vision_transformer.py": [
+        10129,
+        "3d2dd861d535434c4202c1b488436433fc545d558899a48c392c240b4afe8abf"
+      ],
+      "src/models/utils/patch_embed.py": [
+        1372,
+        "8167c7a9a9a15dfff81a0e3b8cdfcbfab6881cc0da396cc130c4729ccba75c11"
+      ],
+      "src/models/utils/pos_embs.py": [
+        3579,
+        "3fff7d09a8e99eaaca0c3e436ecc5794dc9e62245fe3e5489e8cd37a23f771a8"
+      ],
+      "src/models/utils/modules.py": [
+        5304,
+        "b4e2f4259a2255173d1059865691e7e45974d121781601035c44c589a1bf62e7"
+      ],
+      "src/utils/tensors.py": [
+        2220,
+        "774a0f81eea52d2fcc4373818d8aab04e790c14f029e37e415ec0e5f6df2a8cb"
+      ]
+    }
+  },
+  "jepa-wms": {
+    "repo": "facebookresearch/jepa-wms",
+    "revision": "13cf1d9c7e476f53c17714d2e0f1dc239a883ce0",
+    "prefix": "https://raw.githubusercontent.com/facebookresearch/jepa-wms/13cf1d9c7e476f53c17714d2e0f1dc239a883ce0",
+    "files": {
+      "LICENSE": [
+        19337,
+        "1b0556efdc7e72b17b706c041002c6cdc1e0aa257f5e5676ea0f887b2f0854ec"
+      ],
+      "app/plan_common/models/prop_embedding.py": [
+        2913,
+        "22ab8c47b39a906d37e747a342959f9b492f54776ae80bcb675ee738573c7c51"
+      ],
+      "app/plan_common/models/vit.py": [
+        9036,
+        "81d53872f60477ed3191f14ab3c71ee74e914945df3fac1a1ee378b9905d4087"
+      ],
+      "app/plan_common/models/AdaLN_vit.py": [
+        14446,
+        "77e20661849a33199c581b4ab47e2d0417ef2e81571e4998a30cc242b68abe97"
+      ],
+      "src/models/utils/modules.py": [
+        16234,
+        "aabc4baa04036c05142a4e314d1712141a38e31611121d56d21674750f303fe8"
+      ],
+      "src/utils/tensors.py": [
+        2245,
+        "a19ba8e3494b801394352d18f565befeed9a7e47d3e3ea72b20a050cfab66c1a"
+      ],
+      "src/utils/logging.py": [
+        7277,
+        "ed71caf9e9c1219894223647926fc8116fe31991d22e9c272c435e947b0ebe79"
+      ]
+    }
+  },
+  "DINO-Foresight": {
+    "repo": "Sta8is/DINO-Foresight",
+    "revision": "3ccd0f75ce08a8b43109a5c5d423823aee0e0f61",
+    "prefix": "https://raw.githubusercontent.com/Sta8is/DINO-Foresight/3ccd0f75ce08a8b43109a5c5d423823aee0e0f61",
+    "files": {
+      "LICENSE": [
+        1074,
+        "12d732b7752329465072c47bf0477a2a9789a87cfa12d4deb272dd29371d9c15"
+      ],
+      "src/attention_masked.py": [
+        13037,
+        "fab91f2cc334de80cc3f18830dad29790edbdb258be685c4bedb46076bcba29b"
+      ]
+    }
+  },
+  "LeVJEPA-1.5-Large": {
+    "repo": "galilai-group/LeVJEPA-1.5-Large",
+    "revision": "7479a97b2313ae8da4a1341f371e23d3b99f1f59",
+    "prefix": "https://huggingface.co/galilai-group/LeVJEPA-1.5-Large/raw/7479a97b2313ae8da4a1341f371e23d3b99f1f59",
+    "files": {
+      "modeling_levjepa.py": [
+        35892,
+        "764b1f208732e42889d717e2427295d1efd2f6e6c2b59a321671703572390efc"
+      ],
+      "configuration_levjepa.py": [
+        1575,
+        "3c8756c0afd578610c9ce7e4874e3cd8326b8a69a4767ad4ff82f0210a9e5df6"
+      ],
+      "README.md": [
+        6412,
+        "5c26d2597ffddc51840129f49011e1f9567bcf68119b897725c2b28e36df2b1f"
+      ]
+    }
+  },
+  "dinov2": {
+    "repo": "facebookresearch/dinov2",
+    "revision": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "prefix": "https://raw.githubusercontent.com/facebookresearch/dinov2/7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+    "files": {
+      "LICENSE": [
+        11359,
+        "600cc67cc4cb2f5ea317dcfc687ad1c74dc4bec8782bbe9db0afd83513b935b7"
+      ],
+      "dinov2/models/vision_transformer.py": [
+        16438,
+        "7799a260f2d7d0fe197331d08502fb8c542f9b7424723650f6a39b64fa2639ea"
+      ],
+      "dinov2/layers/__init__.py": [
+        498,
+        "1b55deed39d5ab0b589bef421bbfe06f24a10cd590a0f8403234c9ee4e34109d"
+      ],
+      "dinov2/layers/attention.py": [
+        3298,
+        "79c7be7a452b3aad96698ec38d5d5150b9f4d8ac084fa93324510dc9f624775d"
+      ],
+      "dinov2/layers/block.py": [
+        11609,
+        "60c0ac7dfa4474be313fabfa5a23d82faf6f0cecd4e720a88be35de9788cb636"
+      ],
+      "dinov2/layers/dino_head.py": [
+        2007,
+        "9fdb1fa61c0609dc0876f711f9d0d828c33bf9fd972aab3d9c968d44e16b98d1"
+      ],
+      "dinov2/layers/drop_path.py": [
+        1157,
+        "b9f8236e86054b9d9a71275efcad2a9ecaa1f86b529d4b8d6109ddb5e806f67a"
+      ],
+      "dinov2/layers/layer_scale.py": [
+        1097,
+        "dadd5aafe178f1bf72a205a02a6645c7e635cacbad585d4a7369c200c6e89135"
+      ],
+      "dinov2/layers/mlp.py": [
+        1269,
+        "255825c73b60a916dd00eb1e38aacbcdbf316e40d6a005efb46e245b7edb43aa"
+      ],
+      "dinov2/layers/patch_embed.py": [
+        2829,
+        "40da6add3d811198ea3e17cb99cdd4e5cda59e369efbbe3d18d89308618cf142"
+      ],
+      "dinov2/layers/swiglu_ffn.py": [
+        3200,
+        "e46d2948fb97e497cf991ff82ce30cb59b59fdf2e12a19568417113716b4f119"
+      ]
+    }
+  },
+  "INTACT-JEPA": {
+    "repo": "zju3dv/INTACT-JEPA",
+    "revision": "69f8a2e96c00417a1df1b321e736d2e2634ebe30",
+    "prefix": "https://raw.githubusercontent.com/zju3dv/INTACT-JEPA/69f8a2e96c00417a1df1b321e736d2e2634ebe30",
+    "files": {
+      "LICENSE": [
+        1096,
+        "18050da872ba66b9323605ed190258b991f6ee4e523c1018d654df5276e71ef4"
+      ],
+      "module.py": [
+        10358,
+        "d9ffcb0d178ae3b375c9b0f33ac48a118ae606aec3a26d734f3e9881d6870f5f"
+      ],
+      "jepa.py": [
+        13238,
+        "7811e46bac120b2fb89a89a418d7fa9ff7c1f8efcee35092bfcb088ce5e60652"
+      ]
+    }
+  },
+  "H-JEPA": {
+    "repo": "kevinghst/H-JEPA",
+    "revision": "3cae9e340b2a9c8e00f2302ed1af8f9e9ab7f7c7",
+    "prefix": "https://raw.githubusercontent.com/kevinghst/H-JEPA/3cae9e340b2a9c8e00f2302ed1af8f9e9ab7f7c7",
+    "files": {
+      "LICENSE": [
+        1131,
+        "b1e890933507a009808e2ea532383810763d2e1955593561603af027dfcb624c"
+      ],
+      "h_jepa/loss.py": [
+        2842,
+        "648eb2317727321f53e265f867a35ba47293c73aba40d00339d08f0fea595faf"
+      ],
+      "h_jepa/models/encoders/hf_vit.py": [
+        1310,
+        "01750d793516be3c00adc273bb293231fa4e326a4668bd2c7fdaf24fda31e8e2"
+      ],
+      "h_jepa/models/module.py": [
+        11315,
+        "1014f327f7dd46e54851c90ea2d2cf3d3f06c1d4359aa4cc836bec3122a0b486"
+      ],
+      "h_jepa/models/jepa.py": [
+        17205,
+        "2924b17294fec8d07996f20de15de06af980f9dc132409a78ff140aef14ae002"
+      ],
+      "h_jepa/models/predictors/predictors.py": [
+        5504,
+        "fba1dba4ab68b61a764159be5e7a2bb77526ef700aed79fdb54c958a254f7069"
+      ]
+    }
+  },
+  "diffusion-forcing-transformer": {
+    "repo": "kwsong0113/diffusion-forcing-transformer",
+    "revision": "530f8bf4db91a21964993f214fa4050dbd529591",
+    "prefix": "https://raw.githubusercontent.com/kwsong0113/diffusion-forcing-transformer/530f8bf4db91a21964993f214fa4050dbd529591",
+    "files": {
+      "LICENSE": [
+        1418,
+        "488d2e6d3c75446da8d34409f48a44dd4bae2e6a335bfaf0b897b6f4ec7d0f94"
+      ],
+      "README.md": [
+        8122,
+        "42acf8746ea101dc54914cfc630b23ef88515bda463bfd8c7016f139292db015"
+      ],
+      "configurations/dataset_experiment/kinetics_600_video_generation.yaml": [
+        761,
+        "e07dafaae6cd2be722ad0e6b6ebb26733098a8698a6cef9ec1d0b97dff93f6c8"
+      ],
+      "configurations/algorithm/dfot_video.yaml": [
+        2344,
+        "ea9eaa7530b644b334b9e22724ec8a59e3f59642dd22ed6d1a0db2f7fe2af053"
+      ],
+      "configurations/dataset/kinetics_600.yaml": [
+        836,
+        "0035d3d1446afb724d650f0015b1b14348c9888eab7e2af26d36a973ac2ab05b"
+      ],
+      "configurations/algorithm/backbone/dit3d.yaml": [
+        151,
+        "8a228d16601469f9819aac67636502164c2a7289417548f3c331e6119cc9b730"
+      ],
+      "configurations/shortcut/DiT/XL.yaml": [
+        76,
+        "9e45ac82ad7822893b69bd435a4a95245a1f6b41e00f9030e23f69d36373f123"
+      ],
+      "configurations/dataset_experiment/kinetics_600_video_latent_learning.yaml": [
+        1175,
+        "0036ccff7163ab67547e4c5259b1522514cf7b51b676cfeafa77cd1c740bca79"
+      ],
+      "configurations/algorithm/video_vae.yaml": [
+        761,
+        "ae5a8c66ca2d92cab73339aafc5ce533ce2c07a0089f0928dc894b6f29ac9fee"
+      ],
+      "algorithms/dfot/backbones/base_backbone.py": [
+        1893,
+        "42cec6b050e4c0e6ddf4d67297a8ae8e888dc3d7ce511a6c661407d90db71e68"
+      ],
+      "algorithms/dfot/backbones/modules/embeddings.py": [
+        12600,
+        "1bf2f36d3e7a8a21b81839d545b62483a1b33374f0c20826a3ba7e8f6553dcaf"
+      ],
+      "algorithms/dfot/backbones/modules/normalization.py": [
+        1499,
+        "19288eff58b750a368f34539f54186918363ac28cf47518425149976005b015d"
+      ],
+      "algorithms/dfot/backbones/modules/zero_module.py": [
+        264,
+        "8c641d2fb8b3b025ee78e54df19cd6c1f5aa4eefae3136211161b36261843b10"
+      ],
+      "algorithms/dfot/diffusion/noise_schedule.py": [
+        5647,
+        "43229250babe0219c95b65683638d8f2d2a904b62ed282f522f7a78fac0ea35a"
+      ],
+      "algorithms/dfot/diffusion/discrete_diffusion.py": [
+        19769,
+        "3b2f22a3690c150e59df4e63bf5b479b01d7a44e7b57f33de374b3f9e4aab018"
+      ],
+      "algorithms/dfot/backbones/dit/dit3d.py": [
+        4588,
+        "0b6a230d0dd5b4bf4d18b1589c986884b418a8dbd416b8635be4651fab4277f9"
+      ],
+      "algorithms/dfot/backbones/dit/dit_base.py": [
+        14727,
+        "8ad76cc2f0e83fba8f0032c4852ff0067b71ffe0884b9effe2efedb858bb80a4"
+      ],
+      "algorithms/dfot/backbones/dit/dit_blocks.py": [
+        7549,
+        "b6e50d136840c0170b2248624773900e98ca517e6fbe4e22492e444291c5c815"
+      ],
+      "algorithms/vae/common/base_vae.py": [
+        1399,
+        "2cf4b5daffc456c3e8ef42426b612b4c0f16eab80c8b7c37a91d580bc457c68b"
+      ],
+      "algorithms/vae/common/distribution.py": [
+        2503,
+        "5affa8009de058640a627f44c2200701e135cf2e1b8266ad2d674806f777b0fc"
+      ],
+      "algorithms/vae/common/modules/attention.py": [
+        4929,
+        "9950ab4b7b3f36938722992ba01029d81558c7deb7fe8e13a6a6c07781e440c0"
+      ],
+      "algorithms/vae/common/modules/conv.py": [
+        3747,
+        "0e87f3e251853ce6b77e92c45a1feab35b09b95dd9896b16aaf2bad32f94d536"
+      ],
+      "algorithms/vae/common/modules/normalize.py": [
+        174,
+        "4fb2662687602ebece91858de4443de958a4bc9171816c67d68840270f857fc7"
+      ],
+      "algorithms/vae/common/modules/ops.py": [
+        660,
+        "d9d49de54f160c5c2768676bc5648e12d75a4ea70068695edf0b4d79c8c4a559"
+      ],
+      "algorithms/vae/common/modules/resnet.py": [
+        3432,
+        "6fcd04188cfb41711841e25eb7b945ac578cc98a54d5ff7f51ef285009d97d8b"
+      ],
+      "algorithms/vae/common/modules/updownsample.py": [
+        5296,
+        "6a1b209aa85848a43f1b086582050c3acd210e26a1e4d787d18f4672ce1b6ac4"
+      ],
+      "algorithms/vae/common/modules/utils.py": [
+        1021,
+        "bf1e8e027b0c57ab9e1c67e833818361a49abfcebabe6b875446f572ba1b1d7f"
+      ],
+      "algorithms/vae/common/modules/__init__.py": [
+        380,
+        "218c8a35744a7ead65d910a6208bd63e08333a42ce68728ab0f6765f188c1db6"
+      ],
+      "algorithms/vae/video_vae/model.py": [
+        19747,
+        "8f3f978fc92371110cee1b1f909ff823358d807d6ddcd9ba478dfd0e5d9d6a7e"
+      ]
+    }
+  },
+  "SALT": {
+    "repo": "deepmindby/SALT",
+    "revision": "82d4bde2f6ffc705cb0deba3a12b2285f3a3e889",
+    "prefix": "https://raw.githubusercontent.com/deepmindby/SALT/82d4bde2f6ffc705cb0deba3a12b2285f3a3e889",
+    "files": {
+      "LICENSE": [
+        1111,
+        "1ab8431f4370e814cf3803f2402593f595ad07300dfc49446b644e3f7ada9c1e"
+      ],
+      "salt/models/jepa.py": [
+        3650,
+        "ccec423657dd7d534450170433be9912ec91d3ec3059256b1b91e9ebdc1d8371"
+      ],
+      "salt/models/layers.py": [
+        1389,
+        "7b9f7555f50001fd2798aa33d22d56db978cf6c649052c72d3122b3a181b508c"
+      ],
+      "salt/models/transition.py": [
+        3889,
+        "b93de00643cfc15f265c485a402c71c7f5c812094a56b5985b73ae4a7f4b3498"
+      ]
+    }
+  },
+  "Latent-Foresight": {
+    "repo": "Sta8is/Latent-Foresight",
+    "revision": "662db0ff5252ce9cc3b8dfd07efdf29c44fb965e",
+    "prefix": "https://raw.githubusercontent.com/Sta8is/Latent-Foresight/662db0ff5252ce9cc3b8dfd07efdf29c44fb965e",
+    "files": {
+      "README.md": [
+        12023,
+        "6efdd3af804b2dabe63fe68fa66162a7a7e7eb607f8e17f36b995c90565cac7b"
+      ],
+      "src/modules/autoencoders.py": [
+        18064,
+        "2180896a704921dcc1765bc533b90bcb9307eb16502d1ef3a7349bbcbd3e26ef"
+      ],
+      "src/modules/dit.py": [
+        35818,
+        "5f985bbbedea07d4af5647f1436022a6776fa2a7b24b93fc90d2700165582553"
+      ]
+    }
+  },
+  "robo_jepa": {
+    "repo": "facebookresearch/robo_jepa",
+    "revision": "f93106f5f4a451fd526d51778aa8ab7c852eb824",
+    "prefix": "https://raw.githubusercontent.com/facebookresearch/robo_jepa/f93106f5f4a451fd526d51778aa8ab7c852eb824",
+    "files": {
+      "LICENSE": [
+        20851,
+        "7074fb66818fbbc771e52bb25b0273a586a4ed42bf21c923b7e880cf1a9597e9"
+      ],
+      "configs/released/wm-22m/config.json": [
+        1833,
+        "3d6132b7cc8b5bcade7b26b945fed68849fa271ab144517ac674cdb861497e5a"
+      ],
+      "app/robo_jepa/docs/action_spaces/robocasa.md": [
+        6019,
+        "b654ce4cda9410bea76a5ce95f7875585628d4f4d545a3093edac62b774f58dc"
+      ],
+      "app/robo_jepa/embodiment_preprocessing.py": [
+        21294,
+        "66ccce0c02642021ff528d94e7c45f35cb108dbd185b442397c3683467f82e48"
+      ],
+      "app/robo_jepa/prop_embedding.py": [
+        6964,
+        "4f731d1ff9abbc83fd7a462f4e57dc754732bef5e13fb68f5f5a2b36748e318b"
+      ],
+      "app/robo_jepa/robo_jepa/models/predictor.py": [
+        39764,
+        "6987c5f0579fc8a67e11b13e5a2112873c2367e04bdd249be1ab22ba367c4017"
+      ],
+      "app/robo_jepa/robo_jepa/models/utils/attention.py": [
+        6125,
+        "610cf602d5eed007d459e654984271b0dd814e731341b362b347d927046be5c6"
+      ],
+      "app/robo_jepa/robo_jepa/models/utils/modules.py": [
+        47321,
+        "a697240002731cdb9359ea6a6e770d12b29071f8fcefb4789329ecef5d032eb8"
+      ],
+      "app/robo_jepa/robo_jepa/models/utils/patch_embed.py": [
+        796,
+        "736d0d4d0d0e5a696bf7730f728de3e6f23430fb3e1fcf5eb4fe2633f4be4538"
+      ],
+      "app/robo_jepa/robo_jepa/models/utils/pos_embs.py": [
+        3571,
+        "bc789341c4a1ce7204f97c714ee762bc4a98a9048584863700c512f21665ae12"
+      ],
+      "app/robo_jepa/robo_jepa/models/utils/xformer_utils.py": [
+        13287,
+        "970bc0c9b0c24a402ab56329b30a9156949fbb69f3d2be9cfb8e6043f7e903ea"
+      ],
+      "src/utils/tensors.py": [
+        1660,
+        "b8d2edc7a9dbe2eda13e517e112bbacf47e3263d4ed120987b5ca2fd17d5379b"
+      ]
+    }
+  },
+  "lewam": {
+    "repo": "MinghaoFu/lewam",
+    "revision": "dd36038b8930ca439c2d3c7d4d92f81f1caf6c18",
+    "prefix": "https://raw.githubusercontent.com/MinghaoFu/lewam/dd36038b8930ca439c2d3c7d4d92f81f1caf6c18",
+    "files": {
+      "LICENSE": [
+        1177,
+        "45b57ac4b5dfe8d0d4658ac8fa4d63beb87f01c2e6ace3e01db9a508b3707d4f"
+      ],
+      "lewam/models/module.py": [
+        2390,
+        "72e2cede7ee62138fe36f605f18e077d6dcc04417aaca9c3c2da31ce4b64de3d"
+      ],
+      "lewam/models/encoders.py": [
+        7555,
+        "bf9285d1f70b650bd435fb1bbdbf99f475ed9144bb03afd733773ffb3281c34f"
+      ],
+      "lewam/models/lewam.py": [
+        32287,
+        "eab57177f3af581615494d8485cb13dd86e55cbea471d31195126009fb1fdd86"
+      ]
+    }
+  },
+  "FlexiWorld": {
+    "repo": "Shidu-Ren/FlexiWorld",
+    "revision": "a8cc04dd63ce3c19c4f7fc7ef8e3776492f319a1",
+    "prefix": "https://raw.githubusercontent.com/Shidu-Ren/FlexiWorld/a8cc04dd63ce3c19c4f7fc7ef8e3776492f319a1",
+    "files": {
+      "LICENSE": [
+        1075,
+        "5749e218bfddf87ae13234164d1271aea1d0f2a618413bfd0bc15be36de662d8"
+      ],
+      "third_party/INTACT-LICENSE.txt": [
+        1096,
+        "18050da872ba66b9323605ed190258b991f6ee4e523c1018d654df5276e71ef4"
+      ],
+      "src/flexiworld/models/__init__.py": [
+        63,
+        "53b399864b32b50e4426195039ebb144a02fe9dfaef97ccc796ebee2a4be33e3"
+      ],
+      "src/flexiworld/models/action.py": [
+        19738,
+        "22336a2b1211b3d35992aaf9fd770a03e987154510e4b4b87c16d22c9bc775d4"
+      ],
+      "src/flexiworld/models/layers.py": [
+        10839,
+        "a6424909c1acdf4f8d8e52b1c7c6f1234d806fc6abc8c6e3e42d51dc801d7839"
+      ],
+      "src/flexiworld/models/jepa.py": [
+        12151,
+        "f668015069548acf6d709639881344088209f1268f6987cd8de0ef2238c8a471"
+      ],
+      "src/flexiworld/models/world_model.py": [
+        9218,
+        "b61a1f7b9ae92a599c9758b8780b3141d2573cfb9a3a4ba46ca1f0ec922be444"
+      ]
+    }
+  },
+  "l2wm": {
+    "repo": "yupuyao/l2wm",
+    "revision": "44d37edada835d1df88fb6746fae62d93b6e6623bbc1ab608308ba17594dafa5",
+    "prefix": "https://raw.githubusercontent.com/yupuyao/l2wm/44d37edada835d1df88fb6746fae62d93b6e6623bbc1ab608308ba17594dafa5",
+    "files": {
+      "LICENSE": [
+        11357,
+        "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      ],
+      "licenses/Fast-LeWorldModel.txt": [
+        1068,
+        "d5e7424eeca479279b573597ba2deb9b9e17d33bca77d29d3d5c4ae651ba8b97"
+      ],
+      "licenses/LeWM.txt": [
+        1067,
+        "4882021920cbd61e050e4dc2e02440e9bd36ea4cbc5803e738a2ee3d63502e07"
+      ],
+      "module.py": [
+        4704,
+        "6b0ba478f71f82038ab67641b1de5084f642a4830491cbe43f1ec2a6834d66e6"
+      ],
+      "mulo.py": [
+        4390,
+        "0c61eeb12e3f023dbe5be97a8a1248ac0a83d37860ce7221aedfce5ffab47e5e"
+      ],
+      "jepa.py": [
+        1623,
+        "d154b7983a69f9fa4ba43e8f374542eb3f6184342ab9932808f5d9ddf9bf4e6c"
+      ]
+    }
+  }
+}

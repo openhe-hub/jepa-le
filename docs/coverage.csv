@@ -1,34 +1,34 @@
 axis,question,domain,measure,evidence,groups
-A,State discrimination,science,competing coordinates,proxy,163
-A,State discrimination,physics,camera swap,proxy,106
-A,State discrimination,robot,camera swap,direct,5
-A,State discrimination,navigation,competing coordinates,proxy,185
-A,State discrimination,game,wood vs position,direct,192
-A,State discrimination,traffic,camera swap,direct,29
+A,State,science,competing coordinates,proxy,163
+A,State,physics,camera swap,proxy,106
+A,State,robot,camera swap,direct,5
+A,State,navigation,competing coordinates,proxy,185
+A,State,game,wood vs position,direct,192
+A,State,traffic,camera swap,direct,29
 B,History,science,rate pair,proxy,174
 B,History,physics,rate pair,direct,108
 B,History,robot,rate pair,direct,339
 B,History,navigation,rate pair,direct,204
 B,History,game,rate pair,direct,19
 B,History,traffic,rate pair,direct,229
-C,Action consequences,science,,unavailable,
-C,Action consequences,physics,ramp settings,proxy,97
-C,Action consequences,robot,factorial endpoints,direct,320
-C,Action consequences,navigation,layout flip,direct,256
-C,Action consequences,game,operation analogy,proxy,8
-C,Action consequences,traffic,operation analogy,proxy,160
-D,Prediction reuse,science,two-step feedback,direct,174
-D,Prediction reuse,physics,two-step feedback,direct,108
-D,Prediction reuse,robot,two-step feedback,direct,339
-D,Prediction reuse,navigation,two-step feedback,direct,204
-D,Prediction reuse,game,two-step feedback,direct,19
-D,Prediction reuse,traffic,two-step feedback,direct,229
-E,Goal choice,science,goal swap,direct,169
-E,Goal choice,physics,separate disk goals,direct,128
-E,Goal choice,robot,factorial endpoints,direct,320
-E,Goal choice,navigation,depth overlap comparisons,direct,204
-E,Goal choice,game,crossed wood and exit goals,direct,192
-E,Goal choice,traffic,goal swap,direct,206
+C,Actions,science,,unavailable,
+C,Actions,physics,ramp settings,proxy,97
+C,Actions,robot,factorial endpoints,direct,320
+C,Actions,navigation,layout flip,direct,256
+C,Actions,game,operation analogy,proxy,8
+C,Actions,traffic,operation analogy,proxy,160
+D,Reuse,science,two-step feedback,direct,174
+D,Reuse,physics,two-step feedback,direct,108
+D,Reuse,robot,two-step feedback,direct,339
+D,Reuse,navigation,two-step feedback,direct,204
+D,Reuse,game,two-step feedback,direct,19
+D,Reuse,traffic,two-step feedback,direct,229
+E,Goals,science,goal swap,direct,169
+E,Goals,physics,separate disk goals,direct,128
+E,Goals,robot,factorial endpoints,direct,320
+E,Goals,navigation,depth overlap comparisons,direct,204
+E,Goals,game,crossed wood and exit goals,direct,192
+E,Goals,traffic,goal swap,direct,206
 F,Risk,science,probability readout,proxy,174
 F,Risk,physics,probability readout,proxy,108
 F,Risk,robot,repeated starts risk,direct,132

@@ -1,0 +1,291 @@
+{
+  "mae_k400": {
+    "repo": "MCG-NJU/videomae-base",
+    "revision": "dc740ceda42fce44faed2ea03c6d447db72f6af9",
+    "license": "cc-by-nc-4.0",
+    "file": "model.safetensors",
+    "bytes": 376873760,
+    "sha256": "bc053ca2840a038b1068269a4eec06ca569689e9a1ed9376a5b2b8a111be5290"
+  },
+  "mae_ssv2": {
+    "repo": "MCG-NJU/videomae-base-ssv2",
+    "revision": "644bd7ac060b3af0dd8824cc64b2c1935fec29b1",
+    "license": "cc-by-nc-4.0",
+    "file": "model.safetensors",
+    "bytes": 376873760,
+    "sha256": "2767ac4579e43b375d6c0a68a0842a79f88158a4ef8d205b5ca4af768a401662"
+  },
+  "lewm_pt": {
+    "repo": "quentinll/lewm-pusht",
+    "revision": "22b330c28c27ead4bfd1888615af1340e3fe9052",
+    "license": "mit",
+    "file": "weights.pt",
+    "bytes": 72290721,
+    "sha256": "48938400ae3464c9680731287f583a9cb516f55a8ec64ea13a91be47fb15b607"
+  },
+  "ijepa_h": {
+    "repo": "facebook/ijepa_vith14_1k",
+    "revision": "f157467ea509bc356ff9f61fd3c0d840eec5e04e",
+    "license": "cc-by-nc-4.0",
+    "file": "model.safetensors",
+    "bytes": 2523108984,
+    "sha256": "ad6c1f6e318ace5633bea4496bc5c76248f6dc59c9a0d8a010cf31ed9dee2da8"
+  },
+  "levjepa_l": {
+    "repo": "galilai-group/LeVJEPA-1.5-Large",
+    "revision": "7479a97b2313ae8da4a1341f371e23d3b99f1f59",
+    "license": "cc-by-nc-4.0",
+    "file": "model.safetensors",
+    "bytes": 1212429888,
+    "sha256": "97865db825d8ca2b0d39e66cd12d2d41477e9304ab959116cbcddc1c0206f820"
+  },
+  "dinowm_pt": {
+    "repo": "facebook/jepa-wms",
+    "revision": "9b9c41ef249466630dbf1a20e78391865d07b3b9",
+    "license": "cc-by-nc-4.0",
+    "file": "dino_wm_pusht.pth.tar",
+    "bytes": 274877419,
+    "sha256": "8ec9cb05f22812d7f12e3c216b0637f41641055c0653e503e2746edb981b550f"
+  },
+  "jepawm_pt": {
+    "repo": "facebook/jepa-wms",
+    "revision": "9b9c41ef249466630dbf1a20e78391865d07b3b9",
+    "license": "cc-by-nc-4.0",
+    "file": "jepa_wm_pusht.pth.tar",
+    "bytes": 211639615,
+    "sha256": "9beca3eafe0739c3b3adb5d734fa435ccbda0fea8a65d53d4cccec176aaaa0eb"
+  },
+  "dinov2s": {
+    "repo": "facebook/dinov2-small",
+    "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+    "license": "apache-2.0",
+    "file": "model.safetensors",
+    "bytes": 88249960,
+    "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+  },
+  "dinof": {
+    "repo": "Sta8is/DINO-Foresight",
+    "revision": "9174a31e86c0ccd4df68c8c51f92ccce3313657a",
+    "license": "mit",
+    "file": "dinof_lowres.ckpt",
+    "bytes": 3453815317,
+    "sha256": "e96021094decee440144a56047ac8757905cc5f5f2889b52971094f2fb3cab11"
+  },
+  "dinof_pca": {
+    "repo": "Sta8is/DINO-Foresight",
+    "revision": "9174a31e86c0ccd4df68c8c51f92ccce3313657a",
+    "license": "mit",
+    "file": "dinov2_pca_448_l[2_5_8_11]_1152.pth",
+    "bytes": 21376240,
+    "sha256": "16e897a6f09223192d26684418a157acbe08c9a74c56569707d63b7f15766f2e"
+  },
+  "hjepa_pt": {
+    "repo": "jepa-world-models/h-jepa",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "license": "mit",
+    "remote_path": "pusht/pusht_hjepa_l2/seed42/pusht_hjepa_l2_object.ckpt",
+    "file": "pusht_hjepa_l2_object.ckpt",
+    "bytes": 93237739,
+    "sha256": "3fea307b2f86ab5f4097fdd06ecf3c52bbb41355b689cf792606ab70e711bc36"
+  },
+  "hjepa_stats": {
+    "repo": "jepa-world-models/h-jepa",
+    "revision": "08fc8a21208671a87741f2960aeba9b5db4420e0",
+    "license": "mit",
+    "remote_path": "pusht/pusht_hjepa_l2/seed42/normalizer.pt",
+    "file": "normalizer.pt",
+    "bytes": 2815,
+    "sha256": "8ecc381e8e04650e213eef7007e3ff4a799e95818552fc424bc2dcb11c0d796b"
+  },
+  "intact_pt": {
+    "repo": "INTACT-JEPA/INTACT",
+    "revision": "51a7ad90193c69b8e247a1cf434d90d4a416ae1f",
+    "license": "mit",
+    "remote_path": "INTACT/intact-goal-e1-single-seed3072.tar.gz",
+    "file": "intact-goal-e1-single-seed3072.tar.gz",
+    "bytes": 310468271,
+    "sha256": "c1aa0f5427e16b553efca69bb9483e688dca0723920f358c0e7080b9ad2fa541"
+  },
+  "dfot_k600": {
+    "repo": "kiwhansong/DFoT",
+    "revision": "0959defb4c4fe010f84791d732cc978ad7d49fef",
+    "license": "mit",
+    "remote_path": "pretrained_models/DFoT_K600.ckpt",
+    "file": "DFoT_K600.ckpt",
+    "bytes": 2697578711,
+    "sha256": "80d907c1c6ca51273e2b6844fb127f3f9c3975090e7f00559a6ae6fa3dc39dba"
+  },
+  "dfot_vae": {
+    "repo": "kiwhansong/DFoT",
+    "revision": "0959defb4c4fe010f84791d732cc978ad7d49fef",
+    "license": "mit",
+    "remote_path": "pretrained_models/VideoVAE_K600.ckpt",
+    "file": "VideoVAE_K600.ckpt",
+    "bytes": 706136890,
+    "sha256": "ae0c2a2e68eb8057badd206b96431c6d9ee873d92ca29e94985b74f1f64c34bf"
+  },
+  "salt_pt": {
+    "repo": "ByDM/salt-pusht",
+    "revision": "0a0064e7e6663fa55909bd2828c1c525299a05ee",
+    "license": "mit",
+    "file": "weights.pt",
+    "bytes": 28723769,
+    "sha256": "267b15be51af6434175911cb833442802919095d62cca66b999b6e251676ab29"
+  },
+  "latentf": {
+    "repo": "Sta8is/Latent-Foresight_cs",
+    "revision": "ae7b8afe3308c3889583f27082c338a83846ef0e",
+    "license": "mit",
+    "file": "latent_foresight_cs_lowres.ckpt",
+    "bytes": 5091940053,
+    "sha256": "898769409afc5a64518202e5cc817950424bdd69f91c4918b3ba9d2708e90588"
+  },
+  "latentf_stats": {
+    "repo": "Sta8is/Latent-Foresight_cs",
+    "revision": "ae7b8afe3308c3889583f27082c338a83846ef0e",
+    "license": "mit",
+    "file": "dinov2_stats.pth",
+    "bytes": 35940,
+    "sha256": "a18bac85eea42d7bf95ce8cdb9e23396d41743ac6c4d72910caa70ea2dcff46f"
+  },
+  "salt_rooms": {
+    "repo": "ByDM/salt-tworoom",
+    "revision": "47c4a4bf565295073624f7c383f784caf2ad7245",
+    "license": "mit",
+    "file": "weights.pt",
+    "bytes": 28723769,
+    "sha256": "3a0850e5e3478eaef45fe7249f71fde7be0d2726a57e546a08ddd25391701c17"
+  },
+  "intact_rooms": {
+    "repo": "INTACT-JEPA/INTACT",
+    "revision": "51a7ad90193c69b8e247a1cf434d90d4a416ae1f",
+    "license": "mit",
+    "archive_key": "intact_pt",
+    "archive_member": "checkpoints/intact_goal_tworoom_s3072_p77_v1/weights_epoch_1.pt",
+    "file": "weights_epoch_1.pt",
+    "bytes": 83947776,
+    "sha256": "0cbafe0d2390dfd32a21a70d233d337d386c0a8e0cf3a205ade40f09a8e82cf6"
+  },
+  "robojepa22m": {
+    "file": "cooldown_22m_150k.pth.tar",
+    "bytes": 102192971,
+    "sha256": "bdd77b212d81e11438fd6bd85525bed72ff1f47a6b3211ac925ddfbc7c8351a6",
+    "url": "https://dl.fbaipublicfiles.com/robojepa/wm/wm-22m/cooldown_22m_150k.pth.tar",
+    "license": "cc-by-nc-sa-4.0"
+  },
+  "v1l": {
+    "file": "vitl16.pth.tar",
+    "bytes": 5143105394,
+    "sha256": "0cd3bfce97d04891a31eac70d573ef94f423d858a6b0dc0b3ddf5f8d00b33fe4",
+    "url": "https://dl.fbaipublicfiles.com/jepa/vitl16/vitl16.pth.tar",
+    "license": "cc-by-nc-4.0"
+  },
+  "dinov2_official": {
+    "file": "dinov2_vits14_pretrain.pth",
+    "bytes": 88283115,
+    "sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+    "url": "https://dl.fbaipublicfiles.com/dinov2/dinov2_vits14/dinov2_vits14_pretrain.pth",
+    "license": "apache-2.0"
+  },
+  "lewam_pt": {
+    "repo": "LeWAM/lewam-pusht",
+    "revision": "d8e7039c6e3d8eaec320ba0d0122a5e9c9ce23c2",
+    "license": "mit",
+    "file": "lewam_best.pt",
+    "bytes": 63906043,
+    "sha256": "e649a703b224e4144fa068b73ae6ab3735cf60b81ed2ffe36898c1e26474d5fb"
+  },
+  "lewam_rooms": {
+    "repo": "LeWAM/lewam-tworoom",
+    "revision": "daf0fff66929d30e3eeab1ff4c6e9f0bd045faab",
+    "license": "mit",
+    "file": "lewam_best.pt",
+    "bytes": 63905339,
+    "sha256": "3370e82ce833d1ce2d3d483de8561c78d552cfc3d2f9738a86a9fde647d839b4"
+  },
+  "ok_lejepa": {
+    "repo": "OK-AI/lejepa-vitb16-pretrain-in1k",
+    "revision": "5dd71e2fc9a8e97d84c047f3a8cd5bf19ff199fa",
+    "license": "apache-2.0",
+    "file": "model.safetensors",
+    "bytes": 366820152,
+    "sha256": "5dd54eaa80e3160420a9b1682b2cd2e9505aff6566d1f54b742067fef149f85a"
+  },
+  "ok_dino": {
+    "repo": "OK-AI/dino-vitb16-pretrain-in1k",
+    "revision": "d005b9ab18098bc8af7688f9b66affbe73019bc9",
+    "license": "apache-2.0",
+    "file": "model.safetensors",
+    "bytes": 435765080,
+    "sha256": "5b4a7be0d2d2da42885d7fc479ff034b7b73e85e89ee4f52d2f9fb8f3816af53"
+  },
+  "ok_ibot": {
+    "repo": "OK-AI/ibot-vitb16-pretrain-in1k",
+    "revision": "089288a3d8c5739daa87e7ecc492fa8710b8f308",
+    "license": "apache-2.0",
+    "file": "model.safetensors",
+    "bytes": 435774576,
+    "sha256": "41e5bc52b11025a2d3cbd2528c137ee4689c948b26be9bd3beeeac75b3378fea"
+  },
+  "vj21_2b": {
+    "file": "vjepa2_1_vitG_384.pt",
+    "bytes": 30238058912,
+    "sha256": "7aae1a3c7a31d258af9c985388b5d2f20587469380f2e11b54d7876ac8cfe58a",
+    "url": "https://dl.fbaipublicfiles.com/vjepa2/vjepa2_1_vitG_384.pt",
+    "license": "mit"
+  },
+  "epi_pt": {
+    "repo": "basilboy/epiwm",
+    "revision": "326fac0dbcfe61afce69fd49f4a847030452c679",
+    "license": "mit",
+    "remote_path": "pusht/weights.pt",
+    "file": "weights.pt",
+    "bytes": 72293771,
+    "sha256": "bf57e9b51913e99d2bff4ad2ea60ec990ff19132afd4dbf3b423a17003d545ea"
+  },
+  "epi_rooms": {
+    "repo": "basilboy/epiwm",
+    "revision": "326fac0dbcfe61afce69fd49f4a847030452c679",
+    "license": "mit",
+    "remote_path": "tworoom/weights.pt",
+    "file": "weights.pt",
+    "bytes": 72293771,
+    "sha256": "4b6a1bf510087aeada1d66c9bee21785b8eb3dae1596720dbc54974e7787980c"
+  },
+  "flexi_pt": {
+    "repo": "ryanren0330/FlexiWorld",
+    "revision": "5830e93e881b88914ba80118d621280d91f40ec3",
+    "license": "mit",
+    "remote_path": "pusht/seed3072/weights.pt",
+    "file": "weights.pt",
+    "bytes": 78534409,
+    "sha256": "762adb17c177b3da835bc2c3c5fe409883547b02c98a85883ddf9215010a6d6d"
+  },
+  "flexi_rooms": {
+    "repo": "ryanren0330/FlexiWorld",
+    "revision": "5830e93e881b88914ba80118d621280d91f40ec3",
+    "license": "mit",
+    "remote_path": "tworoom/seed3072/weights.pt",
+    "file": "weights.pt",
+    "bytes": 78504289,
+    "sha256": "85b31ee0bce9f741dc3e4ad8bec3b0c873763700414345841af2a2b402273993"
+  },
+  "l2wm_pt": {
+    "repo": "greycat111/L2WM-PushT",
+    "revision": "c7269477241d52eee91ac9b2a5c4b31401e03ab9",
+    "license": null,
+    "scope": "Local evaluation as instructed by the author model card. No weight redistribution.",
+    "file": "weights.pt",
+    "bytes": 31717355,
+    "sha256": "d070e6e258214ce4f2f1e027d4396c297e593f5f697ee2cd42682bee6c7909bb"
+  },
+  "l2wm_rooms": {
+    "repo": "greycat111/L2WM-TwoRoom",
+    "revision": "d760894e2cd761da4e83f3c23a53a0e5727ae5cc",
+    "license": null,
+    "scope": "Local evaluation as instructed by the author model card. No weight redistribution.",
+    "file": "weights.pt",
+    "bytes": 31717355,
+    "sha256": "8f9333a850106deaa4beefc3771056070615f7f47ba62ad435f8df28f20b2d3a"
+  }
+}
