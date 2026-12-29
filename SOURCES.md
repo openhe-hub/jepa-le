@@ -39,7 +39,7 @@ Obtain these sources from the listed providers under their own terms. A referenc
 | [ARKitScenes](https://github.com/apple-aiml-research/ARKitScenes) · © 2021 Apple Inc. | See the [Apple license](https://github.com/apple-aiml-research/ARKitScenes/blob/main/LICENSE) for redistribution, commercial-use conditions and third-party notices. |
 | [Physics 101](https://phys101.csail.mit.edu/) · Jiajun Wu et al., 2016 | Filmed physical experiments and ramp comparisons. The project page does not establish a general redistribution license. |
 | [Minecraft VPT and BASALT](https://github.com/openai/Video-Pre-Training) | OpenAI’s code license does not grant Minecraft rights. See [Minecraft usage guidelines](https://www.minecraft.net/en-us/usage-guidelines) and the recording provider’s terms. |
-| PushT expert recordings and the custom Franka pick demonstration | The exact source copies used for these experiments lack a verified redistribution grant. The Franka example belongs only to the pilot. |
+| PushT expert recordings and the custom Franka pick demonstration | The exact source copies used for these experiments lack a verified redistribution grant. The [LeWorldModel release](https://huggingface.co/datasets/quentinll/lewm-pusht) of PushT expert data is marked MIT, but we have not confirmed that our copy is the same file. The Franka example belongs only to the pilot. |
 
 ## Input guide
 

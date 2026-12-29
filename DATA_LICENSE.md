@@ -11,4 +11,9 @@ Suggested credit: *JEPA’s Last Exam*, Zhewen He, Junyi Hu, Jiazhao Liang, Haom
 
 Rows with the terms `non-commercial` in the `per-example` score tables were computed from KITTI, Argoverse 2 or ARKitScenes recordings. Use them for non-commercial purposes only and follow the terms of the source.
 
+The cadence scores in `trials.csv` cover all ten temporal sources. The `source` column of `records.csv` names the source of each record. The file holds model scores and opaque IDs, and no frames, audio or text from any recording.
+
+- Use the 8,580 rows from KITTI, Argoverse 2 and ARKitScenes for non-commercial purposes only and follow the terms of the source.
+- For Minecraft VPT, Physics 101 and the PushT expert recordings (9,300 rows) we have not established a redistribution license for the recordings. Our license covers only our own scores for them. It grants no rights in the recordings or in Minecraft content.
+
 Third-party material retains its original terms. See [Sources and reuse](SOURCES.md) for attribution, modifications and access conditions. The [MIT license](https://github.com/openhe-hub/jepa-le/blob/main/LICENSE) covers JLE software.
