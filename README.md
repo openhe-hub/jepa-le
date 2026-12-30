@@ -3,7 +3,7 @@
 **Zhewen He, Junyi Hu, Jiazhao Liang, Haomian Huang, Yi Fang**  
 New York University Abu Dhabi
 
-[Project page](https://openhe-hub.github.io/jepa-le/) · [Hugging Face dataset](https://huggingface.co/datasets/openhe/jepa-le) · [Sources and reuse](SOURCES.md)
+[Paper](https://arxiv.org/abs/2612.45727) · [Project page](https://openhe-hub.github.io/jepa-le/) · [Hugging Face dataset](https://huggingface.co/datasets/openhe/jepa-le) · [Sources and reuse](SOURCES.md)
 
 What does a world model remember when two histories end in the same frame? JLE asks six questions, about state, history, actions, reuse, goals and risk, in six domains.
 
