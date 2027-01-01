@@ -3,8 +3,8 @@
     python3 -m jle_models prepare KEY [KEY ...]          # pinned weights and model definitions, needs network
     python3 -m jle_models TASK KEY ARCHIVE.zip OUT.json  # offline, one GPU
 
-TASK is cadence, location, location_levels, reuse, images, pusht, tworoom or kitchen.
-See README.md for the archives, the keys and the relation to the score tables.
+TASK is cadence, location, location_levels, reuse, images, pusht, pusht_plans, pusht_state, tworoom, kitchen,
+reference or risk. See README.md for the archives, the keys and the relation to the score tables.
 """
 import argparse
 import hashlib
@@ -18,6 +18,8 @@ import zipfile
 import numpy as np
 
 NATIVE = ("v2l", "v2g", "v21g")
+LOW = "v21g_256"                # the v21g checkpoint at its 256-pixel input size
+WHOLE = ("reference", "risk")   # these tasks relate the inputs of an archive to each other
 BASE = NATIVE + ("v21b", "v21l", "dino")
 LARGE = ("v1l", "vj21_2b")
 # Pinned model definitions and extra files each checkpoint needs.
@@ -34,7 +36,7 @@ def prepare(keys):
     from .source import prepare_source
     root = Path(os.environ.get("JLE_WEIGHTS", "weights"))
     for key in keys:
-        if key in BASE:
+        if key in BASE + (LOW,):
             raise SystemExit("Download this checkpoint from the address in base_weights.json. See README.md.")
         name = key if key in SOURCE else key.rsplit("_", 1)[0]
         sources = [SOURCE[name]] if name in SOURCE else []
@@ -52,18 +54,23 @@ def prepare(keys):
             weights(k, root)
 
 
-def build(task, key):
-    """Return a function from one input to its raw scores."""
+def build(task, key, archive=None, any_archive=False):
+    """Return a function from one input to its raw scores. For pusht_state it also takes the identifier."""
     from .base import WEIGHTS, Adapter
     from .registry import load_scorer
-    if task in ("cadence", "location") and key in NATIVE:
+    if task in ("cadence", "location") and key in NATIVE + (LOW,):
         from . import location, speed
         from .fair import Scorer
-        s = Scorer(key)
+        from .low_resolution import LowScorer
+        s = LowScorer() if key == LOW else Scorer(key)
         if task == "cadence":
             info = dict(s.a.info, rows=speed.ROWS, cols=speed.COLS, primary="cos")
             return info, lambda x: speed.record(s, x["rgb"], x["visible"])
         return s.a.info, lambda x: location.record(s, x)
+    if task == "location":
+        from . import location_maps
+        if key in location_maps.KINDS:
+            return location_maps.scorer(key)
     if task == "cadence":
         s = load_scorer("speed", key, WEIGHTS)
         return dict(s.info, **s.metadata), s.record
@@ -90,6 +97,15 @@ def build(task, key):
     if task == "pusht":
         s = load_scorer("branches", key, WEIGHTS)
         return dict(s.info, **s.metadata), s.record
+    if task == "pusht_plans":
+        from .plans import Plans
+        s = Plans(load_scorer("branches", key, WEIGHTS))
+        return dict(s.info, **s.metadata), s.record
+    if task == "pusht_state" and key in ("dinowm_pt", "jepawm_pt"):
+        from .plans import Starts, State
+        starts = Starts(archive, any_archive)
+        s = State(load_scorer("branches", key, WEIGHTS), starts)
+        return dict(s.info, **s.metadata), s.record
     if task == "tworoom":
         from . import rooms
         from .room_extra import make_extra
@@ -105,23 +121,39 @@ def main():
     if sys.argv[1:2] == ["prepare"]:
         return prepare(sys.argv[2:])
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("task", choices=["cadence", "location", "location_levels", "reuse", "images", "pusht", "tworoom", "kitchen"])
+    p.add_argument("task", choices=["cadence", "location", "location_levels", "reuse", "images", "pusht", "pusht_plans", "pusht_state",
+                                    "tworoom", "kitchen", *WHOLE])
     p.add_argument("key")
     p.add_argument("archive", type=Path)
     p.add_argument("out", type=Path)
     p.add_argument("--limit", type=int)
+    p.add_argument("--any-archive", action="store_true", help="pusht_state only: accept an archive other than the complete branches.zip")
+    p.add_argument("--donors", type=Path, default=Path(__file__).with_name("donors.json"), help="reference only")
+    p.add_argument("--records", type=Path, help="reference only: records.csv of the dataset, to name inputs by record ID")
     a = p.parse_args()
+    if a.task in WHOLE and a.limit is not None:
+        p.error("--limit does not apply to this task")
+    if a.task == "reference" and a.key != "dinof":
+        p.error("reference was evaluated for dinof only")
     import torch
     torch.manual_seed(20261226)
     torch.backends.cuda.matmul.allow_tf32 = False
     torch.backends.cudnn.allow_tf32 = False
-    info, record = build(a.task, a.key)
+    if a.task in WHOLE:
+        from . import reference, risk
+        info, examples = (reference.run(a.archive, a.donors, a.records) if a.task == "reference" else
+                          risk.run(a.archive, a.key))
+        a.out.write_text(json.dumps(dict(task=a.task, model=info, examples=examples), allow_nan=False) + "\n")
+        return
+    info, record = build(a.task, a.key, a.archive, a.any_archive)
     examples = {}
     with zipfile.ZipFile(a.archive) as z, torch.inference_mode():
         for name in sorted(n for n in z.namelist() if n.endswith(".npz"))[:a.limit]:
             raw = z.read(name)
             with np.load(io.BytesIO(raw), allow_pickle=False) as item:
-                examples[Path(name).stem] = dict(input_sha256=hashlib.sha256(raw).hexdigest(), **record(item))
+                uid = Path(name).stem
+                scores = record(item, uid) if a.task == "pusht_state" else record(item)
+                examples[uid] = dict(input_sha256=hashlib.sha256(raw).hexdigest(), **scores)
     a.out.write_text(json.dumps(dict(task=a.task, model=info, examples=examples), allow_nan=False) + "\n")
 
 
